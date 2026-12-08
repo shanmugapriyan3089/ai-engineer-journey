@@ -1,0 +1,10 @@
+# secrets: never commit these
+.env
+*.key
+
+# generated files
+.venv/
+__pycache__/
+*.db
+index.json
+.adk/
