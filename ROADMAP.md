@@ -5,7 +5,7 @@ Tick each one when it works and is pushed.
 ## Level 1: foundations (no framework)
 - [x] 01 Chatbot that remembers the conversation
 - [x] 02 Chatbot with a personality and streaming replies
-- [ ] 03 Support ticket extractor (structured output)
+- [x] 03 Support ticket extractor (structured output)
 - [ ] 04 Calculator agent (first tool, own agent loop)
 - [ ] 05 Multi-tool assistant (several tools, error handling)
 
